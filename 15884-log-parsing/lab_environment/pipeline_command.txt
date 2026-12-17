@@ -1,0 +1,1 @@
+grep 'FLAG_DATA' messy_server_logs.txt | cut -d' ' -f6 | tr -d '=' | sort | uniq | tr -d '=\n' > extracted_flag.txt

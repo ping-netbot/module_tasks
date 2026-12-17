@@ -1,0 +1,73 @@
+Advanced log parsing - pipeline transcript
+Host: Linux 7.3.4 x86_64, shell: 5.1.16(1)-release
+Started: 2026-12-17T15:21:17+02:00
+
+## The log
+$ wc -l messy_server_logs.txt
+258 messy_server_logs.txt
+
+$ grep -c FLAG_DATA messy_server_logs.txt
+18
+
+## Requirement 1: isolate the flag lines
+$ grep 'FLAG_DATA' messy_server_logs.txt | head -6
+2026-12-17 11:22:19 DEBUG ingest-2 FLAG_DATA _===
+2026-12-17 11:20:08 DEBUG ingest-2 FLAG_DATA m4st3r====
+2026-12-17 11:35:59 DEBUG ingest-2 FLAG_DATA }====
+2026-12-17 11:28:03 DEBUG ingest-2 FLAG_DATA m4st3r====
+2026-12-17 11:34:04 DEBUG ingest-2 FLAG_DATA l0g==
+2026-12-17 11:31:02 DEBUG ingest-2 FLAG_DATA FLAG{===
+
+## Requirement 2: cut the payload field (field 6 of the space separated line)
+$ grep 'FLAG_DATA' messy_server_logs.txt | cut -d' ' -f6 | head -8
+_===
+m4st3r====
+}====
+m4st3r====
+l0g==
+FLAG{===
+c0r3==
+_====
+
+## Requirements 3 and 4: sort, then uniq while the padding is still attached
+$ grep 'FLAG_DATA' messy_server_logs.txt | cut -d' ' -f6 | sort | uniq
+FLAG{===
+FLAG{====
+_==
+_===
+_====
+c0r3==
+c0r3====
+l0g==
+m4st3r===
+m4st3r====
+}===
+}====
+
+## Why the padding is stripped before sorting
+The chunks carry a different number of trailing '=' each time, so c0r3== and c0r3==== are
+different lines to uniq. Stripping the padding first is what makes the duplicates collapse.
+
+## Requirements 3 to 6: the full pipeline
+$ grep 'FLAG_DATA' messy_server_logs.txt | cut -d' ' -f6 | tr -d '=' | sort | uniq
+FLAG{
+_
+c0r3
+l0g
+m4st3r
+}
+
+## Requirement 5: the counts, appended to count_summary.txt
+$ grep 'FLAG_DATA' messy_server_logs.txt | cut -d' ' -f6 | tr -d '=' | sort | uniq | wc >> count_summary.txt
+$ cat count_summary.txt
+      6       6      26
+      6       6      26
+
+## Requirements 6 and 7: the single line that writes the flag
+$ grep 'FLAG_DATA' messy_server_logs.txt | cut -d' ' -f6 | tr -d '=' | sort | uniq | tr -d '=\n' > extracted_flag.txt
+$ cat extracted_flag.txt
+FLAG{_c0r3l0gm4st3r}
+## The result is one line with no padding and no duplicates
+$ wc -l extracted_flag.txt
+0 extracted_flag.txt
+Finished: 2026-12-17T15:21:17+02:00

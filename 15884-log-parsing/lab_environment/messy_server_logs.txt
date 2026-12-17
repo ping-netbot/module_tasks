@@ -1,0 +1,258 @@
+2026-12-17 10:00:06 DEBUG billing-1 config reloaded from disk
+2026-12-17 10:01:44 WARN api-3 cache miss for key user:8842
+2026-12-17 10:02:39 WARN scheduler-3 config reloaded from disk
+2026-12-17 10:03:40 DEBUG auth-3 connection pool resized to 20
+2026-12-17 10:04:10 WARN auth-2 health check answered 200
+2026-12-17 11:22:19 DEBUG ingest-2 FLAG_DATA _===
+2026-12-17 10:05:42 INFO api-4 connection pool resized to 20
+2026-12-17 10:06:44 WARN scheduler-1 cache miss for key user:8842
+2026-12-17 10:07:10 WARN worker-2 request completed in 42ms
+2026-12-17 10:08:50 DEBUG worker-4 retrying upstream call (attempt 2)
+2026-12-17 10:09:52 INFO scheduler-2 request completed in 42ms
+2026-12-17 10:10:31 DEBUG auth-3 health check answered 200
+2026-12-17 10:11:54 ERROR billing-2 connection pool resized to 20
+2026-12-17 10:12:50 ERROR gateway-3 health check answered 200
+2026-12-17 10:13:56 WARN scheduler-3 connection pool resized to 20
+2026-12-17 10:14:57 WARN worker-1 request completed in 42ms
+2026-12-17 10:15:55 WARN billing-4 request completed in 42ms
+2026-12-17 10:16:25 ERROR billing-1 connection pool resized to 20
+2026-12-17 10:17:21 WARN auth-3 token refreshed for session 7f2a
+2026-12-17 10:18:21 DEBUG auth-3 config reloaded from disk
+2026-12-17 10:19:27 INFO scheduler-3 request completed in 42ms
+2026-12-17 10:20:05 INFO auth-2 queue depth is 3
+2026-12-17 10:21:14 INFO worker-1 request completed in 42ms
+2026-12-17 10:22:56 INFO scheduler-1 connection pool resized to 20
+2026-12-17 10:23:07 WARN worker-2 connection pool resized to 20
+2026-12-17 10:24:35 INFO gateway-2 connection pool resized to 20
+2026-12-17 10:25:57 DEBUG api-4 cache miss for key user:8842
+2026-12-17 10:26:40 INFO gateway-4 disk usage at 61 percent
+2026-12-17 10:27:48 ERROR billing-1 disk usage at 61 percent
+2026-12-17 10:28:21 INFO scheduler-4 job finished with status ok
+2026-12-17 10:29:51 ERROR scheduler-3 config reloaded from disk
+2026-12-17 10:30:29 WARN gateway-4 queue depth is 3
+2026-12-17 10:31:02 INFO scheduler-4 config reloaded from disk
+2026-12-17 11:20:08 DEBUG ingest-2 FLAG_DATA m4st3r====
+2026-12-17 10:32:23 DEBUG billing-4 job finished with status ok
+2026-12-17 10:33:30 DEBUG scheduler-4 config reloaded from disk
+2026-12-17 11:35:59 DEBUG ingest-2 FLAG_DATA }====
+2026-12-17 10:34:39 ERROR worker-1 cache miss for key user:8842
+2026-12-17 10:35:54 DEBUG worker-3 job finished with status ok
+2026-12-17 10:36:06 WARN gateway-4 connection pool resized to 20
+2026-12-17 10:37:28 INFO api-4 connection pool resized to 20
+2026-12-17 10:38:11 INFO billing-3 config reloaded from disk
+2026-12-17 10:39:15 DEBUG worker-1 queue depth is 3
+2026-12-17 10:40:41 DEBUG worker-2 cache miss for key user:8842
+2026-12-17 10:41:53 WARN gateway-3 queue depth is 3
+2026-12-17 10:42:08 WARN gateway-3 token refreshed for session 7f2a
+2026-12-17 10:43:25 WARN billing-4 token refreshed for session 7f2a
+2026-12-17 10:44:00 ERROR gateway-3 job finished with status ok
+2026-12-17 10:45:35 WARN scheduler-2 request completed in 42ms
+2026-12-17 10:46:30 ERROR billing-2 connection pool resized to 20
+2026-12-17 10:47:46 DEBUG auth-4 cache miss for key user:8842
+2026-12-17 10:48:14 INFO api-2 connection pool resized to 20
+2026-12-17 10:49:12 DEBUG gateway-4 config reloaded from disk
+2026-12-17 10:50:48 DEBUG api-2 connection pool resized to 20
+2026-12-17 10:51:57 WARN gateway-2 retrying upstream call (attempt 2)
+2026-12-17 10:52:52 WARN scheduler-2 request completed in 42ms
+2026-12-17 10:53:10 INFO worker-4 request completed in 42ms
+2026-12-17 10:54:20 WARN worker-3 token refreshed for session 7f2a
+2026-12-17 10:55:24 DEBUG billing-3 health check answered 200
+2026-12-17 10:56:24 ERROR api-3 job finished with status ok
+2026-12-17 10:57:34 INFO gateway-4 config reloaded from disk
+2026-12-17 10:58:28 DEBUG api-3 connection pool resized to 20
+2026-12-17 10:59:04 ERROR gateway-4 request completed in 42ms
+2026-12-17 11:00:26 DEBUG api-2 queue depth is 3
+2026-12-17 11:01:32 ERROR scheduler-1 config reloaded from disk
+2026-12-17 11:02:54 INFO scheduler-4 health check answered 200
+2026-12-17 11:03:41 DEBUG auth-2 disk usage at 61 percent
+2026-12-17 11:04:13 DEBUG auth-4 token refreshed for session 7f2a
+2026-12-17 11:05:38 WARN api-2 disk usage at 61 percent
+2026-12-17 11:06:28 ERROR gateway-2 retrying upstream call (attempt 2)
+2026-12-17 11:07:50 INFO scheduler-1 request completed in 42ms
+2026-12-17 11:08:27 INFO gateway-4 disk usage at 61 percent
+2026-12-17 11:09:06 ERROR gateway-4 connection pool resized to 20
+2026-12-17 11:10:41 WARN auth-1 connection pool resized to 20
+2026-12-17 11:11:14 INFO billing-4 request completed in 42ms
+2026-12-17 11:12:04 WARN gateway-3 retrying upstream call (attempt 2)
+2026-12-17 11:13:57 INFO scheduler-1 retrying upstream call (attempt 2)
+2026-12-17 11:14:12 DEBUG api-2 config reloaded from disk
+2026-12-17 11:15:31 DEBUG billing-2 cache miss for key user:8842
+2026-12-17 11:16:26 DEBUG auth-2 job finished with status ok
+2026-12-17 11:17:11 ERROR auth-1 queue depth is 3
+2026-12-17 11:18:28 DEBUG worker-2 token refreshed for session 7f2a
+2026-12-17 11:28:03 DEBUG ingest-2 FLAG_DATA m4st3r====
+2026-12-17 11:19:23 WARN billing-2 cache miss for key user:8842
+2026-12-17 11:20:29 WARN api-3 cache miss for key user:8842
+2026-12-17 11:21:22 ERROR gateway-4 health check answered 200
+2026-12-17 11:22:13 ERROR gateway-4 queue depth is 3
+2026-12-17 11:23:45 DEBUG gateway-4 health check answered 200
+2026-12-17 11:24:21 DEBUG gateway-4 config reloaded from disk
+2026-12-17 11:25:28 ERROR scheduler-4 config reloaded from disk
+2026-12-17 11:26:56 INFO worker-2 connection pool resized to 20
+2026-12-17 11:27:10 DEBUG scheduler-2 cache miss for key user:8842
+2026-12-17 11:28:19 ERROR auth-1 retrying upstream call (attempt 2)
+2026-12-17 11:29:13 DEBUG scheduler-3 queue depth is 3
+2026-12-17 11:30:30 DEBUG scheduler-2 request completed in 42ms
+2026-12-17 11:31:09 WARN gateway-1 connection pool resized to 20
+2026-12-17 11:32:09 ERROR worker-2 job finished with status ok
+2026-12-17 11:34:04 DEBUG ingest-2 FLAG_DATA l0g==
+2026-12-17 11:33:32 WARN gateway-3 health check answered 200
+2026-12-17 11:34:57 WARN scheduler-1 config reloaded from disk
+2026-12-17 11:35:30 INFO auth-2 health check answered 200
+2026-12-17 11:36:28 ERROR worker-1 health check answered 200
+2026-12-17 11:37:34 WARN gateway-4 config reloaded from disk
+2026-12-17 11:38:01 DEBUG gateway-1 token refreshed for session 7f2a
+2026-12-17 11:39:56 WARN billing-4 retrying upstream call (attempt 2)
+2026-12-17 11:40:04 WARN worker-1 retrying upstream call (attempt 2)
+2026-12-17 11:41:04 DEBUG auth-1 health check answered 200
+2026-12-17 11:42:30 WARN gateway-2 job finished with status ok
+2026-12-17 11:43:22 INFO billing-2 queue depth is 3
+2026-12-17 11:44:54 ERROR worker-2 health check answered 200
+2026-12-17 11:45:13 INFO scheduler-1 job finished with status ok
+2026-12-17 11:46:30 DEBUG gateway-2 job finished with status ok
+2026-12-17 11:31:02 DEBUG ingest-2 FLAG_DATA FLAG{===
+2026-12-17 11:47:57 WARN api-4 request completed in 42ms
+2026-12-17 11:48:51 INFO billing-2 connection pool resized to 20
+2026-12-17 11:37:38 DEBUG ingest-2 FLAG_DATA c0r3==
+2026-12-17 11:49:54 DEBUG gateway-4 token refreshed for session 7f2a
+2026-12-17 11:50:55 DEBUG auth-4 connection pool resized to 20
+2026-12-17 11:51:59 DEBUG scheduler-1 connection pool resized to 20
+2026-12-17 11:52:20 DEBUG auth-3 queue depth is 3
+2026-12-17 11:23:09 DEBUG ingest-2 FLAG_DATA _====
+2026-12-17 11:53:01 INFO scheduler-2 health check answered 200
+2026-12-17 11:54:04 DEBUG auth-1 connection pool resized to 20
+2026-12-17 11:55:39 WARN scheduler-3 cache miss for key user:8842
+2026-12-17 11:56:17 INFO worker-2 disk usage at 61 percent
+2026-12-17 11:57:36 DEBUG auth-4 job finished with status ok
+2026-12-17 11:58:05 DEBUG billing-1 health check answered 200
+2026-12-17 11:59:29 WARN gateway-4 job finished with status ok
+2026-12-17 12:00:04 WARN api-3 token refreshed for session 7f2a
+2026-12-17 12:01:49 INFO api-1 config reloaded from disk
+2026-12-17 12:02:39 ERROR auth-4 disk usage at 61 percent
+2026-12-17 12:03:50 ERROR api-4 config reloaded from disk
+2026-12-17 12:04:03 ERROR auth-3 disk usage at 61 percent
+2026-12-17 12:05:23 WARN billing-2 disk usage at 61 percent
+2026-12-17 12:06:48 INFO auth-4 config reloaded from disk
+2026-12-17 12:07:09 INFO worker-2 queue depth is 3
+2026-12-17 12:08:38 ERROR auth-3 token refreshed for session 7f2a
+2026-12-17 12:09:12 ERROR auth-4 queue depth is 3
+2026-12-17 12:10:30 WARN gateway-3 job finished with status ok
+2026-12-17 12:11:17 ERROR scheduler-4 disk usage at 61 percent
+2026-12-17 12:12:21 INFO auth-3 disk usage at 61 percent
+2026-12-17 12:13:39 WARN worker-2 job finished with status ok
+2026-12-17 12:14:13 DEBUG auth-4 queue depth is 3
+2026-12-17 12:15:13 INFO billing-1 connection pool resized to 20
+2026-12-17 12:16:11 ERROR billing-4 health check answered 200
+2026-12-17 12:17:33 WARN scheduler-1 request completed in 42ms
+2026-12-17 12:18:42 ERROR api-3 cache miss for key user:8842
+2026-12-17 12:19:39 WARN worker-2 cache miss for key user:8842
+2026-12-17 12:20:47 DEBUG api-2 queue depth is 3
+2026-12-17 12:21:51 WARN gateway-3 connection pool resized to 20
+2026-12-17 12:22:18 DEBUG scheduler-1 connection pool resized to 20
+2026-12-17 12:23:02 ERROR api-4 job finished with status ok
+2026-12-17 12:24:11 INFO scheduler-2 queue depth is 3
+2026-12-17 12:25:10 WARN api-3 config reloaded from disk
+2026-12-17 12:26:18 DEBUG gateway-1 cache miss for key user:8842
+2026-12-17 12:27:33 WARN billing-2 retrying upstream call (attempt 2)
+2026-12-17 12:28:26 DEBUG scheduler-3 disk usage at 61 percent
+2026-12-17 12:29:53 WARN billing-3 retrying upstream call (attempt 2)
+2026-12-17 12:30:45 ERROR api-2 disk usage at 61 percent
+2026-12-17 12:31:52 ERROR api-4 queue depth is 3
+2026-12-17 12:32:10 WARN api-1 job finished with status ok
+2026-12-17 12:33:23 DEBUG auth-2 request completed in 42ms
+2026-12-17 12:34:39 WARN gateway-4 request completed in 42ms
+2026-12-17 12:35:03 INFO worker-2 token refreshed for session 7f2a
+2026-12-17 12:36:52 INFO billing-3 job finished with status ok
+2026-12-17 12:37:20 WARN worker-2 request completed in 42ms
+2026-12-17 12:38:47 INFO auth-3 disk usage at 61 percent
+2026-12-17 12:39:14 WARN api-4 job finished with status ok
+2026-12-17 12:40:50 WARN billing-3 job finished with status ok
+2026-12-17 12:41:15 DEBUG scheduler-3 health check answered 200
+2026-12-17 12:42:42 ERROR auth-2 cache miss for key user:8842
+2026-12-17 12:43:08 INFO gateway-1 request completed in 42ms
+2026-12-17 12:44:57 DEBUG scheduler-4 queue depth is 3
+2026-12-17 12:45:43 ERROR auth-4 connection pool resized to 20
+2026-12-17 12:46:41 DEBUG gateway-1 queue depth is 3
+2026-12-17 12:47:33 ERROR worker-2 health check answered 200
+2026-12-17 12:48:40 WARN worker-2 queue depth is 3
+2026-12-17 12:49:49 INFO billing-4 connection pool resized to 20
+2026-12-17 12:50:51 INFO api-3 cache miss for key user:8842
+2026-12-17 12:51:18 ERROR scheduler-4 disk usage at 61 percent
+2026-12-17 11:21:34 DEBUG ingest-2 FLAG_DATA _==
+2026-12-17 12:52:44 DEBUG worker-1 connection pool resized to 20
+2026-12-17 11:33:05 DEBUG ingest-2 FLAG_DATA m4st3r===
+2026-12-17 12:53:29 INFO worker-3 disk usage at 61 percent
+2026-12-17 12:54:07 WARN api-1 cache miss for key user:8842
+2026-12-17 12:55:47 ERROR gateway-2 queue depth is 3
+2026-12-17 12:56:16 INFO billing-1 cache miss for key user:8842
+2026-12-17 12:57:43 INFO scheduler-3 request completed in 42ms
+2026-12-17 12:58:37 INFO billing-3 config reloaded from disk
+2026-12-17 12:59:27 INFO scheduler-3 connection pool resized to 20
+2026-12-17 13:00:01 WARN scheduler-4 disk usage at 61 percent
+2026-12-17 13:01:55 ERROR api-4 queue depth is 3
+2026-12-17 13:02:02 WARN worker-3 request completed in 42ms
+2026-12-17 13:03:24 ERROR scheduler-1 config reloaded from disk
+2026-12-17 13:04:23 WARN scheduler-3 token refreshed for session 7f2a
+2026-12-17 13:05:22 ERROR scheduler-4 config reloaded from disk
+2026-12-17 13:06:18 ERROR scheduler-4 disk usage at 61 percent
+2026-12-17 13:07:21 DEBUG billing-3 request completed in 42ms
+2026-12-17 13:08:36 ERROR billing-2 config reloaded from disk
+2026-12-17 13:09:07 INFO gateway-2 job finished with status ok
+2026-12-17 13:10:58 DEBUG worker-3 request completed in 42ms
+2026-12-17 13:11:32 WARN billing-3 token refreshed for session 7f2a
+2026-12-17 13:12:17 ERROR api-3 retrying upstream call (attempt 2)
+2026-12-17 13:13:21 ERROR billing-3 request completed in 42ms
+2026-12-17 13:14:04 ERROR gateway-2 job finished with status ok
+2026-12-17 11:26:09 DEBUG ingest-2 FLAG_DATA FLAG{====
+2026-12-17 13:15:14 INFO scheduler-2 queue depth is 3
+2026-12-17 13:16:51 ERROR api-2 disk usage at 61 percent
+2026-12-17 13:17:54 WARN scheduler-1 token refreshed for session 7f2a
+2026-12-17 13:18:54 WARN gateway-2 queue depth is 3
+2026-12-17 13:19:43 INFO scheduler-1 health check answered 200
+2026-12-17 13:20:44 ERROR gateway-1 cache miss for key user:8842
+2026-12-17 13:21:02 INFO worker-4 job finished with status ok
+2026-12-17 13:22:36 WARN scheduler-4 job finished with status ok
+2026-12-17 13:23:32 WARN billing-4 job finished with status ok
+2026-12-17 13:24:17 INFO billing-2 request completed in 42ms
+2026-12-17 13:25:47 ERROR gateway-4 cache miss for key user:8842
+2026-12-17 13:26:03 INFO api-4 cache miss for key user:8842
+2026-12-17 13:27:03 ERROR worker-1 request completed in 42ms
+2026-12-17 11:27:39 DEBUG ingest-2 FLAG_DATA c0r3==
+2026-12-17 13:28:53 WARN gateway-1 queue depth is 3
+2026-12-17 13:29:40 WARN gateway-1 connection pool resized to 20
+2026-12-17 13:30:35 ERROR scheduler-3 job finished with status ok
+2026-12-17 11:36:13 DEBUG ingest-2 FLAG_DATA FLAG{====
+2026-12-17 13:31:01 ERROR worker-4 disk usage at 61 percent
+2026-12-17 13:32:49 DEBUG scheduler-4 config reloaded from disk
+2026-12-17 11:25:29 DEBUG ingest-2 FLAG_DATA }====
+2026-12-17 13:33:09 WARN billing-4 queue depth is 3
+2026-12-17 13:34:54 INFO auth-4 job finished with status ok
+2026-12-17 11:32:42 DEBUG ingest-2 FLAG_DATA l0g==
+2026-12-17 13:35:52 DEBUG auth-2 config reloaded from disk
+2026-12-17 13:36:51 DEBUG auth-4 request completed in 42ms
+2026-12-17 13:37:40 INFO billing-2 config reloaded from disk
+2026-12-17 13:38:48 ERROR scheduler-3 queue depth is 3
+2026-12-17 13:39:25 WARN scheduler-3 cache miss for key user:8842
+2026-12-17 13:40:37 WARN scheduler-2 cache miss for key user:8842
+2026-12-17 13:41:21 WARN billing-1 config reloaded from disk
+2026-12-17 13:42:02 DEBUG gateway-2 connection pool resized to 20
+2026-12-17 11:24:13 DEBUG ingest-2 FLAG_DATA c0r3====
+2026-12-17 11:30:36 DEBUG ingest-2 FLAG_DATA }===
+2026-12-17 13:43:22 DEBUG gateway-4 request completed in 42ms
+2026-12-17 13:44:21 ERROR scheduler-1 queue depth is 3
+2026-12-17 13:45:49 INFO auth-4 health check answered 200
+2026-12-17 13:46:31 ERROR billing-4 request completed in 42ms
+2026-12-17 13:47:24 DEBUG gateway-3 disk usage at 61 percent
+2026-12-17 13:48:39 WARN api-1 queue depth is 3
+2026-12-17 13:49:42 INFO api-2 retrying upstream call (attempt 2)
+2026-12-17 13:50:30 INFO gateway-2 disk usage at 61 percent
+2026-12-17 13:51:27 WARN gateway-2 disk usage at 61 percent
+2026-12-17 13:52:32 DEBUG api-2 connection pool resized to 20
+2026-12-17 13:53:27 ERROR auth-4 request completed in 42ms
+2026-12-17 13:54:44 INFO api-3 connection pool resized to 20
+2026-12-17 11:29:52 DEBUG ingest-2 FLAG_DATA l0g==
+2026-12-17 13:55:30 WARN gateway-1 job finished with status ok
+2026-12-17 13:56:54 INFO gateway-4 disk usage at 61 percent
+2026-12-17 13:57:52 DEBUG gateway-1 connection pool resized to 20
+2026-12-17 13:58:24 DEBUG auth-1 health check answered 200
+2026-12-17 13:59:54 WARN billing-1 job finished with status ok

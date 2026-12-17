@@ -1,0 +1,135 @@
+Day One Linux lab - terminal transcript
+Host: Linux 7.3.4 x86_64
+Shell: 5.1.16(1)-release
+User: sandbox
+Started: 2026-12-17T15:20:27+02:00
+
+### Requirement 1: confirm the shell and the user
+$ pwd
+/tmp/mt
+
+### Requirement 1: confirm the user
+$ whoami
+sandbox
+
+### Requirement 1: kernel and machine
+$ uname -srm
+Linux 7.3.4 x86_64
+
+### Requirement 2: create the practice workspace
+$ mkdir -p /home/sandbox/linux_practice_lab
+
+### Requirement 2: create the nested path with one command
+$ mkdir -p /home/sandbox/linux_practice_lab/test1/test2/test3/test4
+
+### Requirement 2: show the tree that was created
+$ find /home/sandbox/linux_practice_lab -type d | sort
+/home/sandbox/linux_practice_lab
+/home/sandbox/linux_practice_lab/evidence
+/home/sandbox/linux_practice_lab/test1
+/home/sandbox/linux_practice_lab/test1/test2
+/home/sandbox/linux_practice_lab/test1/test2/test3
+/home/sandbox/linux_practice_lab/test1/test2/test3/test4
+
+### Requirement 3: start at the root directory
+$ cd /
+
+### Requirement 3: confirm the root
+$ pwd
+/
+
+### Requirement 3: list the root
+$ ls /
+__modal
+bin
+boot
+desktop-background.png
+dev
+downloads
+etc
+home
+lib
+lib32
+lib64
+libx32
+media
+memory
+mnt
+opt
+proc
+root
+run
+sbin
+skills
+srv
+sys
+tmp
+user-context
+usr
+var
+
+### Requirement 3: step into home
+$ cd /home
+
+### Requirement 3: step into the user home
+$ cd sandbox
+
+### Requirement 3: step into the lab
+$ cd linux_practice_lab
+
+### Requirement 3: step down the nested path one level at a time
+$ cd test1 && cd test2 && cd test3 && cd test4
+
+### Requirement 3: verify the deepest folder
+$ pwd
+/home/sandbox/linux_practice_lab/test1/test2/test3/test4
+
+### Requirement 4: create the hidden file with its value
+$ echo 'WSL_LAB_READY' > .flag.txt
+
+### Requirement 4: long listing that includes hidden files
+$ ls -la
+total 12
+drwxr-xr-x 2 sandbox sandbox 4096 Dec 17 15:20 .
+drwxr-xr-x 3 sandbox sandbox 4096 Dec 17 15:20 ..
+-rw-r--r-- 1 sandbox sandbox   14 Dec 17 15:20 .flag.txt
+
+### Requirement 5: display the flag value
+$ cat .flag.txt
+WSL_LAB_READY
+
+### Requirement 5: save the same value into the project folder
+$ cat .flag.txt > /home/sandbox/linux_practice_lab/flag_output.txt
+
+### Requirement 5: verify the saved copy
+$ cat /home/sandbox/linux_practice_lab/flag_output.txt
+WSL_LAB_READY
+
+### Requirement 6: create the backup directory
+$ mkdir -p /home/sandbox/backup_config
+
+### Requirement 6: copy /etc/hostname into it
+$ cp /etc/hostname /home/sandbox/backup_config/
+
+### Requirement 6: rename the copy
+$ mv /home/sandbox/backup_config/hostname /home/sandbox/backup_config/hostname.bak
+
+### Requirement 6: show the result
+$ ls -l /home/sandbox/backup_config
+total 4
+-rw-r--r-- 1 sandbox sandbox 22 Dec 17 15:20 hostname.bak
+
+### Requirement 7: read the rm help to find the recursive and force options
+$ rm --help 2>&1 | grep -m1 -A1 -- '--recursive'
+  -r, -R, --recursive   remove directories and their contents recursively
+  -d, --dir             remove empty directories
+
+### Requirement 7: remove the directory and its contents
+$ rm -rf /home/sandbox/backup_config
+
+### Requirement 7: confirm it is gone
+$ ls -d /home/sandbox/backup_config 2>&1 || true
+ls: cannot access '/home/sandbox/backup_config': No such file or directory
+
+
+Finished: 2026-12-17T15:20:27+02:00

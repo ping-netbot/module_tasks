@@ -1,0 +1,26 @@
+pwd
+whoami
+uname -srm
+mkdir -p /home/sandbox/linux_practice_lab
+mkdir -p /home/sandbox/linux_practice_lab/test1/test2/test3/test4
+find /home/sandbox/linux_practice_lab -type d | sort
+cd /
+pwd
+ls /
+cd /home
+cd sandbox
+cd linux_practice_lab
+cd test1 && cd test2 && cd test3 && cd test4
+pwd
+echo 'WSL_LAB_READY' > .flag.txt
+ls -la
+cat .flag.txt
+cat .flag.txt > /home/sandbox/linux_practice_lab/flag_output.txt
+cat /home/sandbox/linux_practice_lab/flag_output.txt
+mkdir -p /home/sandbox/backup_config
+cp /etc/hostname /home/sandbox/backup_config/
+mv /home/sandbox/backup_config/hostname /home/sandbox/backup_config/hostname.bak
+ls -l /home/sandbox/backup_config
+rm --help 2>&1 | grep -m1 -A1 -- '--recursive'
+rm -rf /home/sandbox/backup_config
+ls -d /home/sandbox/backup_config 2>&1 || true
